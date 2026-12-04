@@ -1,9 +1,9 @@
 {
-  "timestamp_utc": "2026-12-03T20:55:13.832384+00:00",
-  "current_bitcoin_block": 978661,
+  "timestamp_utc": "2026-12-04T10:33:36.179937+00:00",
+  "current_bitcoin_block": 978739,
   "target_launch_block": 1000000,
-  "blocks_remaining": 21339,
-  "estimated_launch_utc": "2027-05-01 01:25 UTC",
+  "blocks_remaining": 21261,
+  "estimated_launch_utc": "2027-05-01 02:03 UTC",
   "horizon_years": 114,
   "horizon_end_block": 6995816,
   "covenant_text": "REGENERATIVE COMPUTE (regenerativecompute.io | regenerativecompute.org) — TIMECHAIN COVENANT: Sustaining Life on Earth and Beyond. New Civilizational KPI: Lift humanity starting from the most vulnerable populations—bringing sovereign food, clean atmospheric water, and Terra Preta soil regeneration to all Madagascans and Lemurians across a 114-year low-time-preference horizon (Block #1,000,000 Launch -> Block #6,995,816 / Year 2140), while flight-qualifying closed-loop life support for Mars. Every watt of compute warms life.",
